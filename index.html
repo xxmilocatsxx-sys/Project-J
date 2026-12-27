@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0878d1">
+  <title>Project J — Play, Create, Connect</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Project J home"><span class="brand-mark">J</span><span>PROJECT J</span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-page="home">Home</button>
+      <button class="nav-link" data-page="discover">Discover</button>
+      <button class="nav-link" data-page="avatar">Avatar</button>
+      <button class="nav-link" data-page="catalog">Catalog</button>
+    </nav>
+    <div class="top-actions">
+      <button class="text-button" data-page="login">Log In</button>
+      <button class="primary-button small" data-page="signup">Sign Up</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="side-label">MENU</div>
+      <button class="side-link active" data-page="home">⌂ <span>Home</span></button>
+      <button class="side-link" data-page="discover">▦ <span>Discover</span></button>
+      <button class="side-link" data-page="avatar">◉ <span>Avatar</span></button>
+      <button class="side-link" data-page="catalog">◇ <span>Catalog</span></button>
+      <button class="side-link" data-page="profile">♙ <span>Profile</span></button>
+      <button class="side-link" data-page="messages">✉ <span>Messages</span></button>
+      <div class="side-note"><strong>PROJECT J</strong><br><span>2020–2022 era concept</span></div>
+    </aside>
+
+    <section class="content" id="app" aria-live="polite">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+          <h1>Play. Create.<br><span>Connect.</span></h1>
+          <p class="hero-sub">Discover community-made experiences and make this world your own.</p>
+          <button class="primary-button" data-page="discover">Explore experiences <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="cube">J</div></div>
+      </section>
+
+      <div class="section-heading"><div><p class="eyebrow">FIND YOUR NEXT FAVORITE</p><h2>Featured experiences</h2></div><button class="subtle-button" data-page="discover">See all →</button></div>
+      <div class="game-grid" id="featured-games">
+        <article class="game-card"><div class="game-thumb thumb-blue"><span>01</span><b>NEON<br>CITY</b></div><div class="game-info"><strong>Neon City</strong><span>Explore a bright new city</span></div></article>
+        <article class="game-card"><div class="game-thumb thumb-purple"><span>02</span><b>SKY<br>ISLANDS</b></div><div class="game-info"><strong>Sky Islands</strong><span>Build above the clouds</span></div></article>
+        <article class="game-card"><div class="game-thumb thumb-orange"><span>03</span><b>BLOCK<br>RACERS</b></div><div class="game-info"><strong>Block Racers</strong><span>Race with your friends</span></div></article>
+      </div>
+      <div class="info-strip"><div class="info-icon">✦</div><div><strong>A world made by its community</strong><p>Creator tools, profiles and social features are planned for upcoming milestones.</p></div></div>
+      <footer>Project J is an independent community platform concept and is not affiliated with Roblox Corporation.</footer>
+    </section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
